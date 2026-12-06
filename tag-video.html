@@ -9,6 +9,16 @@
 
 <link type='text/css' rel='stylesheet' href='estilo.css'/>
     <!--<base href="https://meuted.io"/>-->
+
+<style>
+
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+</style>
+
 </head>
 
 <body>
@@ -32,20 +42,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   
 <h2>webm</h2>
-<video controls="controls" src="videos/nina.webm" type="video/webm" max-width="100%"></video> 
+<video controls="controls" src="videos/nina.webm" type="video/webm" ></video> 
 
 
 <h2>mp4</h2>
-<video controls="controls" max-width="100%">
+<video controls="controls" >
   <source src="videos/nina.mp4" type="video/mp4" />
 </video>
 
 <h2>ogv com loop</h2>
-<video loop='loop' controls="controls" src="videos/nina.ogv" max-width="100%"></video> 
+<video loop='loop' controls="controls" src="videos/nina.ogv" ></video> 
 
 
 <h2>mp4 ou ogv com loop</h2>
-<video controls="controls" loop='loop' max-width="100%">
+<video controls="controls" loop='loop' >
   <source src="videos/nina.mp4" type="video/mp4" />
   <source src="videos/nina.ogv" type="video/ogv" />
 </video>
