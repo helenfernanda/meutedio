@@ -1,0 +1,21 @@
+## Correção do tamanho da grade do site IMP
+
+O código errado:
+
+.whitespace-nowrap {white-space:nowrap;}
+
+Correção:
+
+.whitespace-nowrap {white-space:normal;}
+
+Para adicionar essa linha de código ao seu navegador, use uma das seguintes extensões. Elas funcionam tanto no computador quanto no celular:
+
+* Chromium e derivados: Custom CSS by Denis: https://chromewebstore.google.com/detail/custom-css-by-denis/cemphncflepgmgfhcdegkbkekifodacd
+
+* Firefox e derivados: Custom CSS por Kenny Oi: https://addons.mozilla.org/pt-BR/firefox/addon/qb-custom-css/
+
+Você adiciona o código à extensão com o site aberto: https://gh.impconcursos.com.br.
+
+Este é o código que você cola na caixa de texto da extensão:
+
+.whitespace-nowrap {white-space:normal;}
