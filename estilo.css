@@ -59,7 +59,7 @@ mark {color:var(--mark-color);background:var(--mark-bg);}
 code, .code {color:var(--code-color); padding:10px; font-family:'courier new';}
 pre {font-family:'courier new';}
 
-.code {
+code, .code {
   max-width: 100%;
   overflow-wrap: anywhere;   /* quebra strings longas */
   word-break: break-word;
