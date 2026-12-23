@@ -16,13 +16,13 @@
   --termo-color:light-dark(olive,#9c0);
   --mark-bg:light-dark(yellow,yellow);
   --mark-color:light-dark(#000,#000);
-  --barra-rolagem: light-dark (#fff,#333);
-  --barra-rolagem-thumb: light-dark (#fff,#333); 
-  --barra-rolagem-thumb-hover: light-dark (#fff,#333);
-  --barra-rolagem-active: light-dark (#99cc00,#333);
-  --barra-rolagem-track: light-dark (#fff,#333);
-  --barra-rolagem-track-piece: light-dark (#fff,#333);
-  --barra-rolagem-corner: light-dark (#fff,#333);   
+  --barra-rolagem: light-dark(#fff,#333);
+  --barra-rolagem-thumb: light-dark(#fff,#333); 
+  --barra-rolagem-thumb-hover: light-dark(#fff,#333);
+  --barra-rolagem-active: light-dark(#99cc00,#333);
+  --barra-rolagem-track: light-dark(#fff,#333);
+  --barra-rolagem-track-piece: light-dark(#fff,#333);
+  --barra-rolagem-corner: light-dark(#fff,#333);   
 }
 
 :root {
@@ -40,7 +40,7 @@
 * {color:var(--primary-color); transition: all 1s ease; scrollbar-color:var(--primeiro-titulo-color) var(--primary-background); scroll-behavior: smooth; text-decoration-skip-ink:none; text-underline-position:under;}
 
 html {background-image:url("https://meuted.io/images/3100844.png"),url("https://meuted.io/images/3100786.png");
-   background-blend-mode:multiply; scrollbar-color:white #160B2B;}
+   background-blend-mode:multiply; scrollbar-color:white #160B2B;  padding-inline: 1vw;}
 
 body {color:var(--primary-background); background: var(--primary-background); font-family:"Vend Sans",sans-serif; font-size:1.2em; margin:1vw; border:0;padding:1vw;place-self: center;width: fit-content;  margin: 1vw auto;}
 
