@@ -1,0 +1,169 @@
+Descobri hoje que o $[border.color=9c0,style=double,width=7,radius=5 Misskey] tem uma $[tada linguagem de marcação] própria cheia de $[rainbow $[fg.color=fc0 frufrus]]. E essa $[jump brincadeira] funciona aqui no $[sparkle Catodon].
+
+código: `$[fg.color=f0f Catodon]`
+resultado: $[fg.color=f0f Catodon]
+
+código: `$[bg.color=0ff Catodon]`
+resultado: $[bg.color=0ff Catodon]
+
+código: `$[border.color=9c0,style=double,width=7,radius=5 Catodon]`
+resultado: $[border.color=9c0,style=double,width=7,radius=5 Catodon] 
+
+código: `$[bounce Catodon]`
+resultado: $[bounce Catodon] 
+
+código: `$[bounce.speed=3s Catodon]`
+resultado: $[bounce.speed=3s Catodon] 
+
+código: `$[bounce.speed=7s Catodon]`
+resultado: $[bounce.speed=7s Catodon] 
+
+código: `$[blur informação secreta]`
+resultado: $[blur informação secreta] 
+
+código: `$[flip Catodon]`
+resultado: $[flip Catodon] 
+
+código: `$[flip.v Catodon]`
+resultado: $[flip.v Catodon] 
+
+código: `$[flip.h,v Catodon]`
+resultado: $[flip.h,v Catodon] 
+
+código: `$[font.serif Brasília é a capital do Brasil]`
+resultado: $[font.serif Brasília é a capital do Brasil]
+
+código: `$[font.monospace Brasília é a capital do Brasil]`
+resultado: $[font.monospace Brasília é a capital do Brasil]
+
+código: `$[font.cursive Brasília é a capital do Brasil]`
+resultado: $[font.cursive Brasília é a capital do Brasil]
+
+código: `$[font.fantasy Brasília é a capital do Brasil]`
+resultado: $[font.fantasy Brasília é a capital do Brasil]
+
+código: `$[jelly Catodon]`
+resultado: $[jelly Catodon] 
+
+código: `$[jelly.speed=3s Catodon]`
+resultado: $[jelly.speed=3s Catodon] 
+
+código: `$[jelly.speed=7s Catodon]`
+resultado: $[jelly.speed=7s Catodon] 
+
+código: `$[jump Catodon]`
+resultado: $[jump Catodon] 
+
+código: `$[jump.speed=3s Catodon]`
+resultado: $[jump.speed=3s Catodon] 
+
+código: `$[jump.speed=7s Catodon]`
+resultado: $[jump.speed=7s Catodon] 
+
+código: `$[position.x=0.5,y=0.5 arroz]feijão`
+resultado: $[position.x=0.5,y=0.5 arroz]feijão
+
+código: `$[rainbow Catodon]`
+resultado: $[rainbow Catodon]
+
+código: `$[rainbow.speed=5s Catodon]`
+resultado: $[rainbow.speed=5s Catodon]
+
+código: `$[rainbow $[fg.color=f0f Catodon]]`
+resultado: $[rainbow $[fg.color=f0f Catodon]]
+
+código: `$[rainbow $[fg.color=0f0 Catodon]]`
+resultado: $[rainbow $[fg.color=0f0 Catodon]]
+
+código: `$[rainbow.speed=5s $[fg.color=f00 Catodon]]`
+resultado: $[rainbow.speed=5s $[fg.color=f00 Catodon]]
+
+código: `$[rainbow.speed=5s $[fg.color=00f Catodon]]`
+resultado: $[rainbow.speed=5s $[fg.color=00f Catodon]]
+
+código: `$[rotate Catodon]`
+resultado: $[rotate Catodon] 
+
+código: `$[rotate.deg=45 Catodon]`
+resultado: $[rotate.deg=45 Catodon] 
+
+código: `$[rotate.deg=180 Catodon]`
+resultado: $[rotate.deg=180 Catodon] 
+
+código: `$[scale.x=3,y=2 Catodon]`
+resultado: $[scale.x=3,y=2 Catodon]
+
+código: `$[shake Catodon]`
+resultado: $[shake Catodon]
+
+código: `$[shake.speed=3s Catodon]`
+resultado: $[shake.speed=3s Catodon]
+
+código: `$[shake.speed=7s Catodon]`
+resultado: $[shake.speed=7s Catodon]
+
+código: `$[sparkle Catodon]`
+resultado: $[sparkle Catodon]
+
+código: `$[spin Catodon]`
+resultado: $[spin Catodon]
+
+código: `$[spin.left Catodon]`
+resultado: $[spin.left Catodon]
+
+código: `$[spin.alternate Catodon]`
+resultado: $[spin.alternate Catodon]
+
+código: `$[spin.x Catodon]`
+resultado: $[spin.x Catodon]
+
+código: `$[spin.x,left Catodon]`
+resultado: $[spin.x,left Catodon]
+
+código: `$[spin.x,alternate Catodon]`
+resultado: $[spin.x,alternate Catodon]
+
+código: `$[spin.y Catodon]`
+resultado: $[spin.y Catodon]
+
+código: `$[spin.y,left Catodon]`
+resultado: $[spin.y,left Catodon]
+
+código: `$[spin.y,alternate Catodon]`
+resultado: $[spin.y,alternate Catodon]
+
+código: `$[spin.speed=3s Catodon]`
+resultado: $[spin.speed=3s Catodon]
+
+código: `$[spin.speed=7s Catodon]`
+resultado: $[spin.speed=7s Catodon]
+
+código: `$[tada Catodon]`
+resultado: $[tada Catodon]
+
+código: `$[tada.speed=3s Catodon]`
+resultado: $[tada.speed=3s Catodon] 
+
+código: `$[tada.speed=7s Catodon]`
+resultado: $[tada.speed=7s Catodon] 
+
+código: `$[twitch Catodon]`
+resultado: $[twitch Catodon] 
+
+código: `$[twitch.speed=3s Catodon]`
+resultado: $[twitch.speed=3s Catodon] 
+
+código: `$[twitch.speed=7s Catodon]`
+resultado: $[twitch.speed=7s Catodon] 
+
+código: `$[unixtime 1798001048]`
+resultado: $[unixtime 1798001048]
+
+código: `$[x2 Catodon]`
+resultado: $[x2 Catodon]
+
+código: `$[x3 Catodon]`
+resultado: $[x3 Catodon]
+
+código: `$[x4 Catodon]`
+resultado: $[x4 Catodon]
